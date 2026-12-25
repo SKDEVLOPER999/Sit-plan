@@ -1,4 +1,4 @@
 {
-  "enabled": false,
-  "message": "Mikhmon is currently OFF"
+  "enabled": true,
+  "message": "Mikhmon is currently ON"
 }
